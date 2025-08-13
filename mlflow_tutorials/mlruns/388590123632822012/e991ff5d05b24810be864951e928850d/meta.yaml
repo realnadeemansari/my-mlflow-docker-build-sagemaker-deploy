@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/e991ff5d05b24810be864951e928850d/artifacts
+end_time: 1748870325607
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: e991ff5d05b24810be864951e928850d
+run_name: spiffy-mouse-648
+run_uuid: e991ff5d05b24810be864951e928850d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870295804
+status: 3
+tags: []
+user_id: MMNAD1

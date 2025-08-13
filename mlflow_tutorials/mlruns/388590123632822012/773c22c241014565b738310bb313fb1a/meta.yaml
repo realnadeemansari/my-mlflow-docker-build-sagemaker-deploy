@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/773c22c241014565b738310bb313fb1a/artifacts
+end_time: 1748870234011
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 773c22c241014565b738310bb313fb1a
+run_name: monumental-shad-76
+run_uuid: 773c22c241014565b738310bb313fb1a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870203831
+status: 3
+tags: []
+user_id: MMNAD1

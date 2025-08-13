@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1748870825219
+current_stage: None
+description: ''
+last_updated_timestamp: 1748870825219
+name: wine-quality
+run_id: 23b26b9fee6142e28519678373ddb800
+run_link: ''
+source: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/23b26b9fee6142e28519678373ddb800/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/23b26b9fee6142e28519678373ddb800/artifacts/model
+user_id: null
+version: 1

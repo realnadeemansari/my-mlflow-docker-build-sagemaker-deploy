@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/581db4a5328444febd589e9e056eff15/artifacts
+end_time: 1748867063136
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 581db4a5328444febd589e9e056eff15
+run_name: amusing-bird-503
+run_uuid: 581db4a5328444febd589e9e056eff15
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867058509
+status: 4
+tags: []
+user_id: MMNAD1

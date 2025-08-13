@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/7d07d99c9aaa4a19afaaa402fc7a43cc/artifacts
+end_time: 1748867674378
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 7d07d99c9aaa4a19afaaa402fc7a43cc
+run_name: bold-bug-564
+run_uuid: 7d07d99c9aaa4a19afaaa402fc7a43cc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867669747
+status: 4
+tags: []
+user_id: MMNAD1

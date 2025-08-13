@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1748940544601
+current_stage: None
+description: ''
+last_updated_timestamp: 1748940544601
+name: sk-learn-random-forest-reg-model
+run_id: 2743b076c3dd452c97e99109e671d190
+run_link: ''
+source: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/2743b076c3dd452c97e99109e671d190/artifacts/sklearn-model
+status: READY
+status_message: null
+storage_location: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/2743b076c3dd452c97e99109e671d190/artifacts/sklearn-model
+user_id: null
+version: 1

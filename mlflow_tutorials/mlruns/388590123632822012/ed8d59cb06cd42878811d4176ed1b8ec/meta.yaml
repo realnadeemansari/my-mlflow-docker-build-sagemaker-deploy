@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/ed8d59cb06cd42878811d4176ed1b8ec/artifacts
+end_time: 1748867905822
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: ed8d59cb06cd42878811d4176ed1b8ec
+run_name: unique-kite-541
+run_uuid: ed8d59cb06cd42878811d4176ed1b8ec
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867901215
+status: 4
+tags: []
+user_id: MMNAD1

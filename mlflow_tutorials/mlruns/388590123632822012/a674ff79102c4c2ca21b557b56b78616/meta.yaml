@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/a674ff79102c4c2ca21b557b56b78616/artifacts
+end_time: 1748867063162
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: a674ff79102c4c2ca21b557b56b78616
+run_name: industrious-vole-912
+run_uuid: a674ff79102c4c2ca21b557b56b78616
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867058177
+status: 4
+tags: []
+user_id: MMNAD1

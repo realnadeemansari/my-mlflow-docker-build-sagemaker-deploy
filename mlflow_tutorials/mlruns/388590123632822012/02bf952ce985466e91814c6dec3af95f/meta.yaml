@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/02bf952ce985466e91814c6dec3af95f/artifacts
+end_time: 1748867227781
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 02bf952ce985466e91814c6dec3af95f
+run_name: resilient-ape-433
+run_uuid: 02bf952ce985466e91814c6dec3af95f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867223408
+status: 4
+tags: []
+user_id: MMNAD1
