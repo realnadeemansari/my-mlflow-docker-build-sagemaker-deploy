@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/0f68ccf6a9c24119977c4eda4fe2c3a9/artifacts
+end_time: 1748870265993
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 0f68ccf6a9c24119977c4eda4fe2c3a9
+run_name: powerful-stork-184
+run_uuid: 0f68ccf6a9c24119977c4eda4fe2c3a9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870234164
+status: 3
+tags: []
+user_id: MMNAD1

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/3d9a6f5e27554817a1c01f3455797da7/artifacts
+end_time: 1748869312396
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 3d9a6f5e27554817a1c01f3455797da7
+run_name: victorious-sow-44
+run_uuid: 3d9a6f5e27554817a1c01f3455797da7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748869307031
+status: 4
+tags: []
+user_id: MMNAD1

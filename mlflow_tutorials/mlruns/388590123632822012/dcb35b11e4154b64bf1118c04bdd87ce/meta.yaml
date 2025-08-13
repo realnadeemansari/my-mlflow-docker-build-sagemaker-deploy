@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/dcb35b11e4154b64bf1118c04bdd87ce/artifacts
+end_time: 1748868127028
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: dcb35b11e4154b64bf1118c04bdd87ce
+run_name: useful-newt-937
+run_uuid: dcb35b11e4154b64bf1118c04bdd87ce
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748868122117
+status: 4
+tags: []
+user_id: MMNAD1

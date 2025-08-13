@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/9d8bcb68772145628d2536034abfb8be/artifacts
+end_time: 1748870203628
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 9d8bcb68772145628d2536034abfb8be
+run_name: youthful-perch-770
+run_uuid: 9d8bcb68772145628d2536034abfb8be
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870173882
+status: 3
+tags: []
+user_id: MMNAD1

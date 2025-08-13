@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/308ad393be5440dd82afd1831f56023d/artifacts
+end_time: 1748867905844
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 308ad393be5440dd82afd1831f56023d
+run_name: auspicious-crab-793
+run_uuid: 308ad393be5440dd82afd1831f56023d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867900276
+status: 4
+tags: []
+user_id: MMNAD1

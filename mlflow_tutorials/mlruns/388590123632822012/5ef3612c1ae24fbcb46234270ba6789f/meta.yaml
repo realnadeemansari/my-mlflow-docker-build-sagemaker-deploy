@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/5ef3612c1ae24fbcb46234270ba6789f/artifacts
+end_time: 1748867227798
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 5ef3612c1ae24fbcb46234270ba6789f
+run_name: rare-seal-345
+run_uuid: 5ef3612c1ae24fbcb46234270ba6789f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867223035
+status: 4
+tags: []
+user_id: MMNAD1

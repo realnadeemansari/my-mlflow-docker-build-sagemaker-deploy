@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/a9450723e6ed49beb6d5f4dd6b0cafde/artifacts
+end_time: 1748870413541
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: a9450723e6ed49beb6d5f4dd6b0cafde
+run_name: enthused-donkey-324
+run_uuid: a9450723e6ed49beb6d5f4dd6b0cafde
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870131148
+status: 3
+tags: []
+user_id: MMNAD1

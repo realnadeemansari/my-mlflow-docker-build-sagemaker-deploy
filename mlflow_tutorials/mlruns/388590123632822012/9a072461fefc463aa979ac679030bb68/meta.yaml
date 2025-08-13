@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/9a072461fefc463aa979ac679030bb68/artifacts
+end_time: 1748870356525
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: 9a072461fefc463aa979ac679030bb68
+run_name: unleashed-mare-658
+run_uuid: 9a072461fefc463aa979ac679030bb68
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748870325765
+status: 3
+tags: []
+user_id: MMNAD1

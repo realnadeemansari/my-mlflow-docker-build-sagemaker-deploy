@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/388590123632822012/af08f1e3c82b402d8215d4bbbd7725b9/artifacts
+end_time: 1748869352988
+entry_point_name: ''
+experiment_id: '388590123632822012'
+lifecycle_stage: active
+run_id: af08f1e3c82b402d8215d4bbbd7725b9
+run_name: gaudy-ape-925
+run_uuid: af08f1e3c82b402d8215d4bbbd7725b9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748869348492
+status: 4
+tags: []
+user_id: MMNAD1

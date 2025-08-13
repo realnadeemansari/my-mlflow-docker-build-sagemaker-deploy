@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/pm_projects/mlflow_tutorials/mlruns/334666908875511209/72f3b408e4964af79412fee7248ffe9e/artifacts
+end_time: 1748867051595
+entry_point_name: ''
+experiment_id: '334666908875511209'
+lifecycle_stage: active
+run_id: 72f3b408e4964af79412fee7248ffe9e
+run_name: polite-bird-487
+run_uuid: 72f3b408e4964af79412fee7248ffe9e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1748867048355
+status: 4
+tags: []
+user_id: MMNAD1
